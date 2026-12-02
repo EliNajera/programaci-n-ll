@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Unidad6_BD/" />
+  <Project Path="Programacion-2.csproj" Id="a6019bb1-2980-4319-b455-81ebbe1f2cc5" />
+  <Project Path="Unidad2_operadores/Unidad2_operadores.csproj" Id="28b68392-6467-4b02-b141-134994927c0a" />
+  <Project Path="Unidad3_MessageBox/Unidad3_MessageBox.csproj" Id="cc2315f0-a15e-4d91-854d-bf48002bcd49" />
+  <Project Path="Unidad4_POO/Unidad4_POO.csproj" Id="6f17412f-2ee9-449d-aad7-4ec1dc99b3c1" />
+  <Project Path="Unidad5_Capas/Unidad5_Capas.csproj" Id="f2c501a7-5a58-4386-b64e-95dae92a0bc0" />
+  <Project Path="Unidad7/Unidad7.csproj" Id="c23b8109-99ca-4929-aa5e-0cdc1e882fad" />
+</Solution>
